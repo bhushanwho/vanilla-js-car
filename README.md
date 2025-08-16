@@ -20,6 +20,6 @@ only went as far as visualizing a simple model (one car, many refreshes). the go
 - training the neural network (e.g. gradient descent)  
 - experimenting with reinforcement learning  
 
-## cool stuff i stumbled while looking
+## cool stuff i stumbled on while looking
 
-[this talk](https://youtu.be/ngK33h00iBE?list=PL42jkf1t1F7dFXE7f0VTeFLhW0ZEQ4XJV) — maybe future work to draw ideas from
+[DonkeyCar Sim w/ RL](https://youtu.be/ngK33h00iBE?list=PL42jkf1t1F7dFXE7f0VTeFLhW0ZEQ4XJV)
